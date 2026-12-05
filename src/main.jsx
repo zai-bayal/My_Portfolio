@@ -5,15 +5,11 @@ import {
   ArrowUpRight,
   Code2,
   Database,
-  Github,
-  Linkedin,
-  Mail,
   Menu,
   X,
   GraduationCap,
   Braces,
   Monitor,
-  Download,
 } from "lucide-react";
 import "./styles.css";
 
@@ -126,6 +122,7 @@ function App() {
               className={active === name ? "nav-link active" : "nav-link"}
               href={href}
               onClick={() => closeMenu(name)}
+              aria-current={active === name ? "page" : undefined}
             >
               {name}
             </a>
@@ -352,8 +349,8 @@ function App() {
               <div className="education-content">
                 <span className="skill-group">CURRENTLY STUDYING</span>
                 <h3>
-                  Bachelor of Science in Information Technology Major in web and
-                  app developmet
+                  Bachelor of Science in Information Technology Major in Web and
+                  App Development
                 </h3>
                 <p>STI College Cotabato</p>
                 <div className="education-bottom">
@@ -388,7 +385,12 @@ function App() {
           </div>
           <div className="contact-bottom">
             <span>Prefer email?</span>
-            <button className="email-copy" onClick={copyEmail}>
+            <button
+              type="button"
+              className="email-copy"
+              onClick={copyEmail}
+              aria-live="polite"
+            >
               {copied ? "Email copied!" : email}{" "}
               <span>{copied ? "✓" : "↗"}</span>
             </button>
@@ -398,11 +400,11 @@ function App() {
 
       <footer className="footer">
         <a className="brand footer-brand" href="#home">
-          <span className="brand-mark">{"<"}</span> Bayal, John Zymon A,
+          <span className="brand-mark">{"<"}</span> Bayal, John Zymon A.
           <span className="brand-mark">{" />"}</span>
         </a>
         <span>Designed & built with care.</span>
-        <span>© {new Date().getFullYear()} Your Name</span>
+        <span>© {new Date().getFullYear()} Bayal, John Zymon A.</span>
         <a className="back-top" href="#home">
           Back to top ↑
         </a>

@@ -19,16 +19,8 @@ npm run build
 npm run preview
 ```
 
-## Personalize before publishing
-Search the project for these placeholders and replace them:
-- `Your Name` / `yourname`
-- `your.email@example.com`
-- `[Your City, Country]`
-- `[Your Degree / Program]`
-- `[Your School / University]`
-- `[Start Year]`
-
-Also update the page title and description in `index.html`.
+## Personal information
+The portfolio currently uses Bayal, John Zymon A.'s name, email, location, and education details in `src/main.jsx` and `index.html`. Update those values before publishing if they need to change.
 
 ## Customize
 - Navigation and sections live in `src/main.jsx`.
